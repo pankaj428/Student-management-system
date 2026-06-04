@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <h2>Student management system</h2>
+
+    </nav>
+
+    <div class="control">
+        <input type="text" placeholder="Search students" id="search">
+
+        <button id="addBtn">Add</button>
+    </div>
+
+    <section class="card-container" id="cardContainer">
+
+        <!-- <div class="card">
+            <h3 class="name">
+                Name :Pankaj kumar
+            </h3>
+
+            <p class="roll">
+                Roll Number :23011045
+            </p>
+
+            <p class="branch">
+                Branch : CSE
+            </p>
+
+            <p class="sem">
+                Semester : 6th
+            </p>
+
+            <p class="year">
+                Year : 3rd
+            </p>
+
+        </div> -->
+    </section>
+
+
+    <!-- modal for pop-up form -->
+
+
+    <div class="modal" id="studentModal">
+
+        <div class="modal-content">
+
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="name" placeholder="Student Name" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')">
+
+                <input type="text" id="roll" placeholder="Roll Number" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+                <input type="text" id="branch" placeholder="Branch" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')">
+
+                <select id="semester">
+
+                    <option value="">
+                        Select Semester
+                    </option>
+
+                    <option>1st</option>
+                    <option>2nd</option>
+                    <option>3rd</option>
+                    <option>4th</option>
+                    <option>5th</option>
+                    <option>6th</option>
+                    <option>7th</option>
+                    <option>8th</option>
+
+                </select>
+
+                <select id="year">
+
+                    <option value="">
+                        Select Year
+                    </option>
+
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+
+                </select>
+
+                <div class="btn-group">
+
+                    <button type="submit" class="save-btn">
+                        Save
+                    </button>
+
+                    <button type="button" id="closeBtn" class="cancel-btn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+    
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
